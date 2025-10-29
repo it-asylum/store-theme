@@ -6,6 +6,7 @@
        * For example, `flex-layout.row#deals` is defined in the `deals.json` file. */
       "flex-layout.row#deals",
       "__fold__",
+      "rich-text#demo-title",
       "rich-text#shelf-title",
       "flex-layout.row#shelf",
       "info-card#home",
@@ -44,10 +45,16 @@
       "blockClass": "carousel"
     }
   },
-
+  "rich-text#demo-title": {
+    "title":"Hola",
+    "props": {
+      "text": "## Hola Mundo",
+      "blockClass": "demotitle"
+    }
+  },
   "rich-text#shelf-title": {
     "props": {
-      "text": "## Summer",
+      "text": "## Summer1111",
       "blockClass": "shelfTitle"
     }
   },
